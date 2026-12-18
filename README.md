@@ -5,7 +5,7 @@ A moral-dilemma game. Read 15 short comic stories across three levels, answer Ye
 Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## Run locally
-    python3 -m http.server 8000
+    python3 -m https://what-is-wrong-and-right.vercel.app/
 then open http://localhost:8000
 
 ## Structure
