@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## Run locally
     python3 -m https://what-is-wrong-and-right.vercel.app/
-then open http://localhost:8000
+then open https://what-is-wrong-and-right.vercel.app/
 
 ## Structure
     index.html      the complete game (self-contained build, this is what gets deployed)
