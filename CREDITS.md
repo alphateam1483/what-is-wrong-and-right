@@ -4,4 +4,4 @@
 - Music (3 loops) and fanfare: add author + licence
 - Icons: Lucide (ISC licence) - https://lucide.dev
 - Fonts: Baloo 2 and Nunito - Google Fonts (OFL)
-- Avatars and comic panels: personal use only, AI-generated, do not publish
+
