@@ -14,7 +14,4 @@ then open https://what-is-wrong-and-right.vercel.app/
     assets/         original images, music and sounds
     CREDITS.md      asset credits and licences
 
-## Deploy on Vercel
-Import the GitHub repo. Framework preset: **Other**. Leave build command and output directory empty.
 
-See CREDITS.md before publishing: some assets still need author and licence info.
